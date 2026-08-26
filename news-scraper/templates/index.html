@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WIRE — Automated News Headline Tracker</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <header class="masthead">
+        <div class="masthead-inner">
+            <h1 class="masthead-title">THE WIRE</h1>
+            <p class="masthead-subtitle">Automated Headline Tracker · Scraped every 30 minutes</p>
+        </div>
+        <div class="masthead-meta" id="masthead-meta">
+            <span id="total-count">0 headlines tracked</span>
+            <span id="last-scrape">Last scrape: —</span>
+        </div>
+    </header>
+
+    <div class="ticker-bar">
+        <div class="ticker-track" id="ticker-track">
+            <span class="ticker-item">Loading latest headlines...</span>
+        </div>
+    </div>
+
+    <main class="content">
+        <div class="toolbar">
+            <button class="btn-primary" id="scrape-btn">Scrape Now</button>
+            <a class="btn-secondary" href="/api/export-csv">Export CSV</a>
+            <span class="toolbar-status" id="toolbar-status"></span>
+        </div>
+
+        <div class="headline-feed" id="headline-feed">
+            <p class="empty-text">No headlines yet — click "Scrape Now" or wait for the next scheduled run.</p>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>Built with Flask · BeautifulSoup · SQLite — Deepanshu Bisht</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
