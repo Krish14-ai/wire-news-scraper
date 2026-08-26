@@ -30,25 +30,6 @@ without a single compatibility headache.
 
 ---
 
-## 🖼️ Screenshots
-
-> _Add your own screenshots/GIF here after running the app — this is what makes
-> your GitHub repo and LinkedIn post stand out. A screen recording of the
-> scrolling ticker + live "Scrape Now" button works great._
-
-<div align="center">
-
-<!-- Replace the lines below with your actual screenshots -->
-<!-- ![Dashboard](docs/screenshot-dashboard.png) -->
-<!-- ![Ticker in action](docs/screenshot-ticker.gif) -->
-
-**📸 Dashboard preview — _add screenshot here_**
-
-**🎥 Live ticker demo — _add GIF here_**
-
-</div>
-
----
 
 ## ✨ Features
 
